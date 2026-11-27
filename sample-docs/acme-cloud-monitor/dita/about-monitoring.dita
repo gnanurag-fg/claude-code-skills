@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="monitoring-overview">
+  <title>How Acme Cloud Monitor works</title>
+  <conbody>
+    <p>The Acme agent runs on each host and collects CPU, memory, disk, and network metrics every 15 seconds.</p>
+    <p>The agent sends metrics over HTTPS to the Acme ingest service, which stores them for 13 months.</p>
+    <p/>
+    <p>Alert policies evaluate incoming metrics and notify your team when a threshold is crossed. See <xref href="configure-alerts.dita"/>.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="restart-agent">
+  <title>Restart the agent</title>
+  <shortdesc>Restart the Acme agent after you change its configuration file, rotate its API key, or troubleshoot a host that has stopped reporting metrics to Acme Cloud Monitor, so that the agent reloads its settings, reconnects to the ingest service, and resumes sending data without requiring you to uninstall and then reinstall it on the affected host.</shortdesc>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>You should connect to the host using SSH.</cmd>
+      </step>
+      <step>
+        <info><p>Run <codeph>sudo systemctl restart acme-agent</codeph>.</p></info>
+      </step>
+      <step>
+        <cmd>Check the status with <codeph>systemctl status acme-agent</codeph>.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

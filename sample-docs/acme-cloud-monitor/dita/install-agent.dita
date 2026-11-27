@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="install-agent">
+  <title>Install the monitoring agent</title>
+  <shortdesc>Install the Acme agent on a Linux host so that it starts sending metrics to Acme Cloud Monitor.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>You need the <uicontrol>Administrator</uicontrol> role and root access to the host.</p>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>In the Acme console, select <menucascade><uicontrol>Hosts</uicontrol><uicontrol>Add host</uicontrol></menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>Copy the install command for Linux.</cmd>
+      </step>
+      <step>
+        <cmd>On the host, run the command as root.</cmd>
+        <info>
+          <codeblock>curl -sSL https://example.com/acme/install.sh | sudo bash -s -- --key YOUR_API_KEY</codeblock>
+        </info>
+      </step>
+      <step>
+        <cmd>Return to the console and select <uicontrol>Verify</uicontrol>.</cmd>
+        <stepresult>
+          <p>The host appears in the <uicontrol>Hosts</uicontrol> list with the status <uicontrol>Reporting</uicontrol>.</p>
+        </stepresult>
+      </step>
+    </steps>
+  </taskbody>
+</task>

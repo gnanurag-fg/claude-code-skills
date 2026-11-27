@@ -1,0 +1,60 @@
+/* Print stylesheet for docs-to-pdf. Change the variables to match your brand. */
+:root {
+  --brand: #1f4e79;
+  --accent: #2e75b6;
+  --text: #222;
+  --muted: #666;
+  --code-bg: #f4f6f8;
+  --border: #d0d7de;
+}
+
+@page {
+  size: A4;
+  margin: 22mm 18mm 22mm 18mm;
+  @bottom-center { content: counter(page); font-size: 9pt; color: var(--muted); }
+  @top-right { content: string(chapter); font-size: 9pt; color: var(--muted); }
+}
+@page :first { @bottom-center { content: none; } @top-right { content: none; } }
+
+body { font-family: "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+       font-size: 10.5pt; line-height: 1.5; color: var(--text); max-width: none; margin: 0; padding: 0; }
+
+/* Title page */
+.title-page { page-break-after: always; height: 230mm; display: flex; flex-direction: column;
+              justify-content: center; border-left: 6px solid var(--brand); padding-left: 14mm; }
+.doc-title { font-size: 30pt; color: var(--brand); margin: 0 0 6mm; border: none; }
+.subtitle { font-size: 15pt; color: var(--accent); margin: 0 0 20mm; }
+.date { color: var(--muted); }
+
+/* Table of contents */
+nav#TOC { page-break-after: always; }
+nav#TOC h2 { font-size: 18pt; color: var(--brand); margin: 0 0 6mm; }
+nav#TOC ul { list-style: none; padding-left: 0; }
+nav#TOC ul ul { padding-left: 6mm; }
+nav#TOC li { margin: 1.5mm 0; }
+nav#TOC a { color: var(--text); text-decoration: none; }
+nav#TOC a::after { content: leader(".") target-counter(attr(href), page); color: var(--muted); }
+
+/* Headings: each H1 starts a new page */
+h1 { string-set: chapter content(); page-break-before: always; font-size: 20pt; color: var(--brand);
+     border-bottom: 2px solid var(--brand); padding-bottom: 2mm; margin-top: 0; }
+h2 { font-size: 14pt; color: var(--brand); margin-top: 8mm; page-break-after: avoid; }
+h3 { font-size: 12pt; color: var(--accent); page-break-after: avoid; }
+
+a { color: var(--accent); }
+code { font-family: "JetBrains Mono", Consolas, monospace; font-size: 9pt;
+       background: var(--code-bg); padding: 0.5px 3px; border-radius: 3px; }
+pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 4px;
+      padding: 3mm; white-space: pre-wrap; page-break-inside: avoid; }
+pre code { background: none; padding: 0; }
+
+table { border-collapse: collapse; width: 100%; margin: 4mm 0; font-size: 9.5pt; page-break-inside: avoid; }
+th { background: var(--brand); color: #fff; text-align: left; }
+th, td { border: 1px solid var(--border); padding: 2mm 3mm; vertical-align: top; }
+tr:nth-child(even) td { background: #f8fafc; }
+
+blockquote { border-left: 4px solid var(--accent); background: #eef5fb; margin: 4mm 0;
+             padding: 2mm 4mm; page-break-inside: avoid; }
+img { max-width: 100%; }
+kbd { border: 1px solid var(--border); border-radius: 3px; padding: 0 3px; font-size: 9pt; }
+header#title-block-header { display: none; }

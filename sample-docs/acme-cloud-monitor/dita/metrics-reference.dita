@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="metrics-reference">
+  <title>Default host metrics</title>
+  <shortdesc>The agent collects these metrics from every host by default.</shortdesc>
+  <refbody>
+    <table frame="all">
+      <tgroup cols="3">
+        <colspec colname="c1"/><colspec colname="c2"/><colspec colname="c3"/>
+        <thead>
+          <row><entry>Metric</entry><entry>Unit</entry><entry>Description</entry></row>
+        </thead>
+        <tbody>
+          <row><entry><codeph>cpu.utilization</codeph></entry><entry>%</entry><entry>Average CPU use across all cores.</entry></row>
+          <row><entry><codeph>mem.used</codeph></entry><entry>MB</entry><entry>Memory in use, excluding cache.</entry></row>
+          <row><entry><codeph>disk.free</codeph></entry><entry>%</entry><entry>Free space on each mounted volume.</entry></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </refbody>
+</reference>

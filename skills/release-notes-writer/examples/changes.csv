@@ -1,0 +1,10 @@
+Key,Type,Summary,Component,Customer Facing,Description
+ACM-1412,Story,Dashboard PDF export via headless renderer,Dashboards,Yes,Users can export any dashboard to PDF from the share menu
+ACM-1420,Story,Slack channel as alert destination,Alerts,Yes,New destination type: Slack webhook. Configure under Alerts > Destinations
+ACM-1388,Bug,Dup alert emails when policy has 2+ conditions,Alerts,Yes,Emails were sent once per matching condition instead of once per incident
+ACM-1395,Bug,Metrics chart tz wrong for UTC+5:30,Dashboards,Yes,Charts showed times offset by 30 min for half-hour time zones
+ACM-1401,Task,Upgrade CI runners to Ubuntu 24.04,Build,No,
+ACM-1403,Task,Refactor alert evaluator for perf,Alerts,No,Internal refactor; evaluation latency down ~40%
+ACM-1405,Story,Agent v1 deprecated,Agent,Yes,v1 agent stops receiving updates in 4.0; migrate to v2 agent
+ACM-1430,Bug,CSV export truncates >10k rows,Reports,Yes,Open. Workaround: filter the report by date range
+ACM-1433,Story,Faster dashboard load,Dashboards,Yes,Dashboards with 20+ widgets load up to 2x faster
