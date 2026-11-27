@@ -32,9 +32,9 @@ These skills work with [Claude Code](https://docs.claude.com/en/docs/claude-code
 **For all your projects**, copy the skill folders into your personal skills folder:
 
 ```bash
-git clone https://github.com/<your-username>/claude-docs-skills.git
+git clone https://github.com/gnanurag-fg/claude-code-skills.git
 mkdir -p ~/.claude/skills
-cp -r claude-docs-skills/skills/* ~/.claude/skills/
+cp -r claude-code-skills/skills/* ~/.claude/skills/
 ```
 
 **For one project only**, copy them into `.claude/skills/` inside that project.
@@ -91,7 +91,7 @@ The PDF builder produces a guide like [this sample](skills/docs-to-pdf/examples/
 ## Repository structure
 
 ```text
-claude-docs-skills/
+claude-code-skills/
 ├── skills/
 │   ├── docs-formatter/          SKILL.md, references/style-guide.md, examples/
 │   ├── docs-quality-check/      SKILL.md, scripts/quality_check.py
@@ -107,7 +107,7 @@ claude-docs-skills/
 
 I lead documentation teams and build AI-assisted documentation workflows: DITA/XML structured authoring, documentation governance, content audits, and automation. I received Model N's N-Ovation Award for release notes automation.
 
-- LinkedIn: [your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/anurag-srivastava-98495315/](https://www.linkedin.com/in/anurag-srivastava-98495315/)
 - Email: gn_anurag@yahoo.co.in
 
 ## License
